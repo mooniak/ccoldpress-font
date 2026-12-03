@@ -1,0 +1,168 @@
+{
+  "id": "ccoldpress",
+  "family": "CCOldPress",
+  "scripts": [
+    "Sinh"
+  ],
+  "version": "1.000",
+  "channel": "canary",
+  "commit": "0c7c491fc5e71749b5f5b181be38a455b0965f09",
+  "commit_short": "0c7c491",
+  "ref_name": "dev",
+  "repository": "mooniak/ccoldpress-font",
+  "run_url": "https://github.com/mooniak/ccoldpress-font/actions/runs/47044229832",
+  "actor": "pathumego",
+  "generated_at": "2026-12-03T05:40:57Z",
+  "qa": {
+    "profile": "mooniak",
+    "verdict": "fail",
+    "pass_rate": 77,
+    "counts": {
+      "FAIL": 1,
+      "WARN": 14,
+      "SKIP": 50,
+      "INFO": 9,
+      "PASS": 81
+    },
+    "total_checks": 155
+  },
+  "stage": {
+    "n": 1,
+    "name": "Bootstrap",
+    "cumulative": 9,
+    "total": 110,
+    "gate_met": true,
+    "kernel_checkable_complete": false,
+    "kernel_complete": null,
+    "unverified_kernel_entries": [
+      "classic-conjuncts",
+      "conjunct-i-forms",
+      "ksha",
+      "rakaransaya",
+      "repaya",
+      "yansaya"
+    ]
+  },
+  "files": [
+    {
+      "path": "fonts/otf/CCOldPressCANARY-Regular.otf",
+      "format": "otf",
+      "bytes": 57248,
+      "sha256": "897aa7bd5cca1929b0b52244d95644cea344b53e2391062604aa9780c6d57d67",
+      "style": "Regular",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/ttf/CCOldPressCANARY-Regular.ttf",
+      "format": "ttf",
+      "bytes": 105332,
+      "sha256": "2fae1670ce2a5dc36985d9dc5f829ab4884374d8ecb171be934407c0211e7b64",
+      "style": "Regular",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/webfonts/CCOldPressCANARY-Regular.woff2",
+      "format": "woff2",
+      "bytes": 49412,
+      "sha256": "2bbc3c17ce9e70bdb67f2a6e27abf2361fcf668598a8ec4561c307993a5de30f",
+      "style": "Regular",
+      "kind": "static"
+    }
+  ],
+  "proof_gate": {
+    "stage": 1,
+    "gated": true,
+    "shown": [
+      "shape-groups",
+      "sinhala-alphabet",
+      "spacing_strings",
+      "test-texts-stages"
+    ],
+    "withheld": [
+      [
+        "classical-texts",
+        9
+      ],
+      [
+        "conjuncts",
+        9
+      ],
+      [
+        "devanagari-pangram",
+        9
+      ],
+      [
+        "display-strings",
+        4
+      ],
+      [
+        "indo-arabic-numerals",
+        4
+      ],
+      [
+        "kern-pairs",
+        3
+      ],
+      [
+        "libreoffice-ui-strings",
+        4
+      ],
+      [
+        "marks",
+        5
+      ],
+      [
+        "mixed-script",
+        9
+      ],
+      [
+        "multiscript",
+        9
+      ],
+      [
+        "numerals",
+        4
+      ],
+      [
+        "ot-features",
+        9
+      ],
+      [
+        "pali-and-sanskrit-words",
+        9
+      ],
+      [
+        "prose",
+        4
+      ],
+      [
+        "punctuation",
+        4
+      ],
+      [
+        "rakar",
+        9
+      ],
+      [
+        "signs-combinations",
+        5
+      ],
+      [
+        "sinhala-pangram",
+        3
+      ],
+      [
+        "structured-texts",
+        4
+      ],
+      [
+        "tamil-pangram",
+        9
+      ]
+    ],
+    "missing_for_next": [
+      "fam-i-term"
+    ],
+    "scripts": []
+  }
+}
